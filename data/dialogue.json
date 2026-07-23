@@ -1,0 +1,22 @@
+[
+  {
+    "speaker": "me",
+    "portrait": "soft-smile",
+    "text": "Hey..."
+  },
+  {
+    "speaker": "me",
+    "portrait": "blush",
+    "text": "I've been thinking..."
+  },
+  {
+    "speaker": "me",
+    "portrait": "laughing",
+    "text": "You spent so much time making something for me."
+  },
+  {
+    "speaker": "me",
+    "portrait": "wink",
+    "text": "So I wanted to make something for you too."
+  }
+]

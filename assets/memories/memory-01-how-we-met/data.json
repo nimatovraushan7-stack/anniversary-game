@@ -1,0 +1,52 @@
+{
+  "id": 1,
+  "chapter": 1,
+  "chapterTitle": "How We Met",
+  "title": "How It All Began",
+  "objective": "Find the beginning of our story.",
+  "type": "story",
+  "x": 610,
+  "y": 665,
+  "scenes": [
+    {
+      "speaker": "me",
+      "portrait": "laughing",
+      "image": "scene-01.png",
+      "text": "It's funny how life works sometimes."
+    },
+    {
+      "speaker": "me",
+      "portrait": "soft-smile",
+      "image": "scene-02.png",
+      "text": "Someone was pretending to be me."
+    },
+    {
+      "speaker": "me",
+      "portrait": "laughing",
+      "image": "scene-03.png",
+      "text": "I couldn't just ignore it..."
+    },
+    {
+      "speaker": "me",
+      "portrait": "blush",
+      "image": "scene-04.png",
+      "text": "I had no idea someone was reading that comment..."
+    },
+    {
+      "speaker": "me",
+      "portrait": "soft-smile",
+      "image": "scene-05.png",
+      "text": "That someone... was you."
+    },
+    {
+      "speaker": "me",
+      "portrait": "laughing",
+      "image": "scene-06.png",
+      "text": "You sent one simple message."
+    }
+  ],
+  "ending": {
+    "image": "final-dm.png",
+    "caption": "One message changed everything. ❤️"
+  }
+}

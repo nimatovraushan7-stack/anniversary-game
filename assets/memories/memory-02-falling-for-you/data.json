@@ -1,0 +1,48 @@
+{
+  "id": 2,
+  "chapter": 2,
+  "chapterTitle": "Falling For You",
+  "title": "Falling For You",
+  "objective": "Relive how I slowly fell in love with you.",
+  "type": "story",
+  "x": 1160,
+  "y": 520,
+  "scenes": [
+    {
+      "speaker": "me",
+      "portrait": "soft-smile",
+      "image": "scene-01.png",
+      "text": "At first...\nwe were just talking."
+    },
+    {
+      "speaker": "me",
+      "portrait": "wink",
+      "image": "scene-02.png",
+      "text": "Whenever I needed someone...\nyou were there."
+    },
+    {
+      "speaker": "me",
+      "portrait": "heart_eyes",
+      "image": "scene-03.png",
+      "text": "The more I got to know you...\nthe more I admired you."
+    },
+    {
+      "speaker": "me",
+      "portrait": "soft-smile",
+      "image": "scene-04.png",
+      "text": "You never gave up."
+    },
+    {
+      "speaker": "me",
+      "portrait": "wink",
+      "image": "scene-05.png",
+      "text": "I couldn't take your exams for you...\n\n...but I could remind you that you were strong enough."
+    },
+    {
+      "speaker": "me",
+      "portrait": "heart_eyes",
+      "image": "scene-06.png",
+      "text": "Distance kept us apart...\n\n...but somehow it never made us feel far away."
+    }
+  ]
+}

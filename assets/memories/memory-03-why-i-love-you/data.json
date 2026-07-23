@@ -1,0 +1,48 @@
+{
+  "id": 3,
+  "chapter": 3,
+  "chapterTitle": "Why I Love You",
+  "title": "Why I Love You",
+  "objective": "Discover why you mean so much to me.",
+  "type": "story",
+  "x": 420,
+  "y": 540,
+  "scenes": [
+    {
+      "speaker": "me",
+      "portrait": "heart_eyes",
+      "image": "scene-01.png",
+      "text": "You were never trying to impress anyone...\nYou were simply being yourself."
+    },
+    {
+      "speaker": "me",
+      "portrait": "blush",
+      "image": "scene-02.png",
+      "text": "Your beauty was obvious...\nBut your modesty made you unforgettable."
+    },
+    {
+      "speaker": "me",
+      "portrait": "soft-smile",
+      "image": "scene-03.png",
+      "text": "Your kindness wasn't something you showed...\nIt was simply part of who you are."
+    },
+    {
+      "speaker": "me",
+      "portrait": "laughing",
+      "image": "scene-04.png",
+      "text": "No matter how difficult life became...\nYou always kept moving forward."
+    },
+    {
+      "speaker": "me",
+      "portrait": "wink",
+      "image": "scene-05.png",
+      "text": "You didn't change who I was...\nYou helped me become someone better."
+    },
+    {
+      "speaker": "me",
+      "portrait": "soft-smile",
+      "image": "scene-06.png",
+      "text": "Every day... I thank God for bringing you into my life.\nAnd if I had to choose again... I would still choose you.\nEvery single time. ❤️"
+    }
+  ]
+}
